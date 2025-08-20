@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <style>
+
+    body {
+      margin: 0;
+      background-color: #000;
+    }
+    
+    .nav-parent {
+      color: #fff;
+      padding: 20px;
+    }
+
+    .nav-parent ul {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      list-style-type: none;
+      font-size: 18px;
+    }
+
+    .nav-parent .links {
+      display: flex;
+      gap: 30px;
+    }
+
+    .links a {
+      text-decoration: none;
+      color: #fff;
+    }
+
+    .links a:hover {
+      background-color: #fff;
+      border-radius: 50px;
+      padding: 5px;
+      color: #000;
+      transition: all ease 0.5s;
+    }
+
+    /* Video slide section of the landing page */
+    .parent-container {
+      display: flex;
+      width: 90%;
+      justify-content: space-between;
+      margin: 80px auto;
+    }
+
+    .videos{
+      height: 350px;
+      width: 400px;
+      border: 2px solid rgba(255, 255, 255, 0.3);
+      border-radius: 10px;
+      transition: all ease 0.3s;
+      background-color:  rgba(255, 255, 255, 0.3);
+    }
+
+    .videos video {
+      height: 90%;
+      width: 100%;
+      object-fit: cover;
+    }
+
+    .videos:hover {
+      transform: scale(1.06);
+    }
+
+    p {
+      color: #fff;
+      margin: 5px;
+      padding: 5px;
+    }
+
+    .explore-section {
+      display: flex;
+      flex-direction: column;
+      color: #fff;
+      text-align: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .explore-section h2 {
+      font-size: 46px;
+      font-weight: 600;
+    }
+
+    .explore-section p {
+      font-size: 18px;
+      font-weight: 400;
+      color:  rgba(255, 255, 255, 0.3);
+    }
+
+    /* Now here is where the image slides start from */
+
+    .image-gallery {
+      width: 90%;
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px;
+      margin: 40px auto;
+
+    }
+
+    .image-gallery .images {
+      height: 350px;
+      width: 400px;
+      border: 2px solid rgba(255, 255, 255, 0.3);
+      border-radius: 5px;
+    }
+
+    .images img {
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body>
+  <div class="nav-parent">
+    <ul>
+      <li>JEM DIGITALS</li>
+      <li class="links">
+        <a href="#">HOME</a>
+        <a href="#">ABOUT</a>
+        <a href="#">CONTACT</a>
+        <a href="#">BLOG</a>
+      </li>
+    </ul>
+  </div>
+  <div class="parent-container">
+    <div class="videos">
+      <video autoplay muted loop>
+        <source src="./about1.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <div class="videos">
+      <video autoplay muted loop>
+        <source src="./about1.mp4" type="video/mp4">
+      </video>
+      <p>Home 2</p>
+    </div>
+
+    <div class="videos">
+      <video autoplay muted loop>
+        <source src="./about1.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+
+  <div class="explore-section">
+    <h2>WELCOME TO THE HOME OF <br> WEB DESIGN</h2>
+    <p>We love to present our utmost value <br> we love making our client happy <br> and always priotize thier ideas</p>
+  </div>
+
+  <div class="image-gallery">
+    <div class="images">
+      <img src="./blog.jpg" alt="picture">
+    </div>
+
+    <div class="images">
+      <img src="./blog.jpg" alt="picture">
+    </div>
+
+    <div class="images">
+      <img src="./blog.jpg" alt="picture">
+    </div>
+  </div>
+</body>
+</html>

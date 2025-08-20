@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Project</title>
+    <link rel="shortcut icon" href="./background.jpg" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caveat:wght@400..700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Edu+QLD+Hand:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+    <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+    <style>
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #000;
+        }
+        .background {
+            background-image: url(./background.jpg);
+            height: 100vh;
+            background-position: center top;
+            background-size: cover;
+            color: #fff;
+            padding: 35px;
+        }
+
+        /* This is the Nav bar Section */
+        nav {
+            text-decoration: none;
+        }
+
+        .nav ul {
+            display: flex;
+            justify-content: space-between;
+            list-style-type: none;
+            font-size: 14px;
+            font-family: sans-serif;
+            font-weight: 500;
+        }
+
+        .nav a {
+            text-decoration: none;
+            color: #fff;
+        }
+
+        .right-links {
+            display: flex;
+            gap: 24px;
+        }
+
+        /* This is the hero section content */
+        .hero-content {
+            height: 70vh;
+            width: 50%;
+            font-size: 50px;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            padding: 10px;
+        }
+
+        .hero-content > .book-button {
+            font-size: 20px;
+            margin-left: 50px;
+            border: 2px solid #fff;
+            display: inline-block;
+            padding: 15px;
+            border-radius: 5px;
+            background-color: #fff;
+        }
+
+        .hero-content > .book-button > a {
+            text-decoration: none;
+            color: #000;
+        }
+
+        .hero-content > .book-button:hover {
+            background-color: #000;
+            color: #fff;
+            border: 2px dashed #fff;
+            transform: scale(1.2);
+        }
+
+        .hero-content .book-button:hover a {
+            color: #fff;
+        }
+
+
+        .hero-content > .lower-section {
+            font-size: 16px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 5px;
+            margin-top: 80px;
+        }
+
+        /* This is the starting of the next section under hero */
+        .h2-containter {
+            display: flex;
+            flex-direction: column;
+            color: #fff;
+            margin: 30px 30px;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .h2-containter > h2 {
+            font-size: 46px;
+            font-family: "Inter", sans-serif;
+            font-weight: 600;
+        }
+
+        .h2-containter > p {
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 18px;
+            font-family: "Inter", sans-serif;
+        }
+
+        .h2-containter > .buy-button {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .buy-button > a {
+            text-decoration: none;
+            color: #fff;
+            font-size: 18px;
+            font-family: "Inter", sans-serif;
+        }
+
+        .buy-button > .button {
+            background-color: #fff;
+            color: #000;
+            padding: 10px;
+            border-radius: 5px;
+            margin: 30px;
+            transition: all ease 0.3s;
+        }
+
+        .buy-button > .button:hover {
+            background-color: #000;
+            transform: scale(1.2);
+            border: 2px dashed #fff;
+            color: #fff;
+        }
+
+        /* This is the figma content section */
+
+        .figma-section {
+            display: flex;
+            width: 90%;
+            height: 500px;
+            background-color: rgba(255, 255, 255, 0.1);
+            margin: 30px auto;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+        }
+
+        .figma {
+            display: flex;
+            height: 380px;
+            width: 45%;
+            background-color: #000;
+            border-radius: 5px;
+            padding: 60px;
+            overflow: auto;
+            justify-content: center;
+            color: #fff;
+            flex-direction: column;
+            align-items: left;
+        }
+
+        .figma > img {
+            height: 40px;
+            width: 40px;
+            
+        }
+
+        .figma h2 {
+            font-size: 48px;
+            font-family: "Inter", sans-serif;
+        }
+
+        .figma p {
+            font-size: 18px;
+            font-family: "Inter", sans-serif;
+            font-weight: 200;
+        }
+
+        .image {
+            background-image: url(./figmapart.jpg);
+            height: 500px;
+            width: 50%;
+            background-size: cover;
+            border-radius: 10px
+        }
+
+        /* The Explore content part */
+        .explore-container {
+            display: flex;
+            flex-direction: column;
+            color: #fff;
+            text-align: center;
+            justify-content: center;
+            margin: 30px 30px;
+        }
+
+        .explore-container h2 {
+            font-size: 46px;
+            font-weight: bold;
+            font-family: "Inter", sans-serif;
+        }
+
+        .explore-container p {
+            font-size: 18px;
+            font-weight: 400;
+            font-family: "Inter", sans-serif;
+            color: rgba(255, 255, 255, 0.5);
+        }
+
+        .explore-container .explore-button {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            font-size: 18px;
+            font-family: "Inter", sans-serif;
+            align-items: center;
+        }
+
+        .explore-container a {
+            text-decoration: none;
+            color: #fff;
+        }
+
+        .explore-button .button{
+            background-color: #fff;
+            color: #000;
+            padding: 10px;
+            border-radius: 10px;
+            margin: 30px;
+        }
+        
+        .explore-button .button:hover {
+            background-color: #000;
+            border: 2px dashed #fff;
+            color: #fff;
+            transform: scale(1.2);
+        }
+        /* The video slides section */
+
+        .videos-container {
+            width: 90%;
+            margin: 20px auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.0);
+            border-radius: 20px;
+            color: #fff;
+        }
+
+        .videos {
+            background: #111;
+            border-radius: 15px;
+            overflow: hidden;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .videos:hover {
+            transform: scale(1.03);
+            cursor: pointer;
+        }
+
+        .videos video {
+            width: 100%;
+            height: 100%px;
+            object-fit: cover;
+            border-radius: 15px 15px 0 0;
+        }
+
+        .videos p {
+            margin: 5px 0;
+            font-weight: 400;
+            font-size: 15px;
+            font-family: "Inter", sans-serif;
+            color: #fff;
+            text-align: left;
+            padding: 10px;
+        }
+
+        /* The Horizontal line styling */
+
+        .breaker {
+            width: 90%;
+            border: 0;
+            height: 1px;
+            background-color: #383737;
+            margin: 80px;
+        }
+
+        /* This is the image content below the videos */
+
+        .image-container {
+            width: 95%;
+            margin: 40px auto;
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+            border-radius: 20px;
+        }
+
+        .image-card {
+            width: 100%;
+            background: #111;
+            border-radius: 15px;
+            overflow: hidden;
+            height: 420px;
+            display: flex;
+            flex-direction: column;
+            cursor: pointer;
+        }
+
+        .image-card:hover {
+            background-color: rgba(103, 101, 101, 0.4);
+        }
+
+        .image-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            border-radius: 15px;
+        }
+
+        .image-card p {
+            margin: 10px;
+            font-size: 1rem;
+            font-weight: 400;
+            color: #fff;
+            text-align: left;
+            font-family: "Inter", sans-serif; 
+        }
+
+        /* This is the CTA Styling */
+
+        .cta-container {
+            background-image: url(./background.jpg);
+            background-position: center top;
+            display: flex;
+            width: 100%;
+            height: 500px;
+            justify-content: center;
+            align-items: center;
+            margin: 50px auto;
+            text-align: center;
+        }
+
+        .cta-content {
+            color: #fff;
+            font-size: 30px;
+            font-weight: lighter;
+            text-align: center;
+            font-family: "Inter", sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .cta-button {
+            background-color: #fff;
+            color: #000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            width: 300px;
+            text-align: center;
+            margin: auto;
+            border-radius: 60px;
+        }
+
+        .cta-button:hover {
+            cursor: pointer;
+            transform: scale(1.1);
+        }
+
+        .cta-button img {
+            height: 30px;
+            
+        }
+
+        /* This is the footer content styling */
+        footer {
+            background: #000;
+            padding: 100px 80px;
+            font-family: 'Segoe UI', sans-serif;
+            color: rgba(255, 255, 255, 0.7); 
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            text-align: center;
+        }
+
+        .footer-email p {
+            margin: 0;
+            font-weight: bold;
+            font-size: 30px;
+        }
+
+        .footer-email a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-email a:hover {
+            color: #fff;
+        }
+
+        .footer-center p {
+            margin: 0;
+            line-height: 1.6;
+            opacity: 0.7; 
+        }
+
+        .footer-socials {
+            display: flex;
+            gap: 15px;
+        }
+
+        .footer-socials a {
+            color: #ffffff;
+            font-size: 20px;
+            padding: 8px;
+            border-radius: 50%;
+            transition: all 0.3s ease;
+        }
+
+        .footer-socials a:hover {
+            background-color: #ffffff;
+            color: #000000;
+        }
+
+        .footer-bottom {
+            background: #0a0a0a;
+            color: rgba(255, 255, 255, 0.7);
+            padding: 15px 30px;
+            font-size: 14px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: relative;
+            width: 100%;
+            box-sizing: border-box;
+            margin: 0;
+        }
+
+        .footer-bottom-left span {
+            margin-right: 16px;
+        }
+
+        .footer-bottom-right {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+        }
+
+        .footer-bottom-right a {
+            text-decoration: none;
+            color: rgba(255, 255, 255, 0.8);
+            transition: color 0.3s ease;
+        }
+
+        .footer-bottom-right a:hover {
+            color: #ffffff;
+        }
+
+        
+
+    </style>
+</head>
+<body>
+    <div class="background">
+       <div class="nav">
+            <ul>
+                <li><a href="#">BOULEVARD</a></li>
+                <li>BRAND DESIGN <br> WEB DEVELOPMENT <br>MOTION GRAPHICS <br> ART DIRECTION</li>
+                <li>©2025</li>
+                <li class= right-links>
+                    <a href="#">CART</a>
+                    <a href="#">MENU</a>
+                </li>
+            </ul>
+       </div>
+
+       <div class="hero-content">
+            <h3>Crafting Identities that <br> spark connections</h3>
+            <p class="book-button"><a href="#">Book a 15-min call</a></p>
+            <p class="lower-section">Inspired by the art of storytelling, we weave elements of context, rhythm, and tone into every project. Whether it’s a dynamic website or a compelling campaign, our designs are crafted to create open loops that draw your audience in and leave a lasting impression.</p>
+       </div>
+    </div>
+
+    <div class="h2-containter">
+        <h2>The Ultimate Webflow template <br>solution for agency</h2>
+        <p>Step inside to uncover pages crafted for agencies ready to stand out</p>
+        <div class="buy-button">
+            <a href="#" class="button">Buy Template</a>
+            <a href="#">Explore</a>
+        </div>
+    </div>
+
+    <div class="figma-section">
+        <div class="figma">
+            <img src="./figma.png" alt="figma-img">
+            <h2>Figma file included</h2>
+            <p>Send us an email to lucas.gusso@gmail.com with your purchase receipt, <br> and we will send you the editable Figma file for the Boulevard Studio <br> template.</p>
+        </div>
+
+        <div class="image">
+
+        </div>
+
+    </div>
+
+    <div class="explore-container">
+        <h2>Explore every corner of <br> Boulevard Studio</h2>
+        <p>Elevate your online presence, boost your agency, and stand out with Boulevard Studio - your <br>Ultimate Webflow Template solution</p>
+        <div class="explore-button">
+            <a href="#" class="button">Buy Template</a>
+            <a href="#">Explore</a>
+        </div>
+    </div>
+
+    <div class="videos-container">
+  <div class="videos">
+    <video autoplay muted loop>
+      <source src="./home1.mp4" type="video/mp4">
+    </video>
+    <p>HOME 1</p>
+  </div>
+
+  <div class="videos">
+    <video autoplay muted loop>
+      <source src="./home2.mp4" type="video/mp4">
+    </video>
+    <p>HOME 2</p>
+  </div>
+
+  <div class="videos">
+    <video autoplay muted loop>
+      <source src="./home3.mp4" type="video/mp4">
+    </video>
+    <p>HOME 3</p>
+  </div>
+</div>
+
+    <div class="videos-container">
+  <div class="videos">
+    <video autoplay muted loop>
+      <source src="./about1.mp4" type="video/mp4">
+    </video>
+    <p>ABOUT 1</p>
+  </div>
+
+  <div class="videos">
+    <video autoplay muted loop>
+      <source src="./about2.mp4" type="video/mp4">
+    </video>
+    <p>ABOUT 2</p>
+  </div>
+
+  <div class="videos">
+    <video autoplay muted loop>
+      <source src="./about3.mp4" type="video/mp4">
+    </video>
+    <p>ABOUT 3</p>
+  </div>
+</div>
+
+    <div class="videos-container">
+  <div class="videos">
+    <video autoplay muted loop>
+      <source src="./work1.mp4" type="video/mp4">
+    </video>
+    <p>WORK 1</p>
+  </div>
+
+  <div class="videos">
+    <video autoplay muted loop>
+      <source src="./work2.mp4" type="video/mp4">
+    </video>
+    <p>WORK 2</p>
+  </div>
+
+  <div class="videos">
+    <video autoplay muted loop>
+      <source src="./work3.mp4" type="video/mp4">
+    </video>
+    <p>WORK 3</p>
+  </div>
+</div>
+
+
+<hr class="breaker">
+
+<div class="image-container">
+  <div class="image-card">
+    <img src="./contact01.jpg" alt="blog-post-image">
+    <p>Contact 1</p>
+  </div>
+
+  <div class="image-card">
+    <img src="./contact02.jpg" alt="blog-post-image">
+    <p>Contact 2</p>
+  </div>
+
+  <div class="image-card">
+    <img src="./contact03.jpg" alt="blog-post-image">
+    <p>Contact 3</p>
+  </div>
+</div>
+
+<div class="image-container">
+  <div class="image-card">
+    <img src="./blog post.jpg" alt="blog-post-image">
+    <p>Blog Post</p>
+  </div>
+
+  <div class="image-card">
+    <img src="./blog.jpg" alt="blog-post-image">
+    <p>Blog</p>
+  </div>
+
+  <div class="image-card">
+    <img src="./pricincg.jpg" alt="blog-post-image">
+    <p>Pricing</p>
+  </div>
+</div>
+
+<div class="image-container">
+  <div class="image-card">
+    <img src="./e-commerce.jpg" alt="blog-post-image">
+    <p>E-Commerce</p>
+  </div>
+
+  <div class="image-card">
+    <img src="./team.jpg" alt="blog-post-image">
+    <p>Team</p>
+  </div>
+
+  <div class="image-card">
+    <img src="./teamcms.jpg" alt="blog-post-image">
+    <p>TeamCMS</p>
+  </div>
+</div>
+
+<div class="image-container">
+  <div class="image-card">
+    <img src="./workcms.jpg" alt="blog-post-image">
+    <p>WorkCMS</p>
+  </div>
+
+  <div class="image-card">
+    <img src="./blog post.jpg" alt="blog-post-image">
+    <p>Blog Post 2</p>
+  </div>
+
+  <div class="image-card">
+    <img src="./blog.jpg" alt="blog-post-image">
+    <p>Blog 2</p>
+  </div>
+</div>
+</div>
+
+<hr class="breaker">
+
+<div class="image-container">
+  <div class="image-card">
+    <img src="./style guide.jpg" alt="blog-post-image">
+    <p>Style Guide</p>
+  </div>
+
+  <div class="image-card">
+    <img src="./changelog.jpg" alt="blog-post-image">
+    <p>Changelog</p>
+  </div>
+
+  <div class="image-card">
+    <img src="./license.jpg" alt="blog-post-image">
+    <p>License</p>
+  </div>
+</div>
+
+<div class="image-container">
+  <div class="image-card">
+    <img src="./password.jpg" alt="blog-post-image">
+    <p>Password</p>
+  </div>
+
+  <div class="image-card">
+    <img src="./notfound404.jpg" alt="blog-post-image">
+    <p>Not Found 404</p>
+  </div>
+
+  <div class="image-card">
+    <img src="./pricincg.jpg" alt="blog-post-image">
+    <p>Pricing</p>
+  </div>
+</div>
+
+<div class="cta-container">
+    <div class="cta-content">
+        <h2>This is where we get in touch <br>
+            and discuss your ideas!</h2>
+
+            <div class="cta-button">
+                <a href="#"><img src="./messenger.png" alt=""></a>
+                <p>Discuss project</p>
+            </div>
+    </div>
+</div>
+
+<footer>
+  <div class="footer-content">
+    <div class="footer-email">
+      <p><a href="#">hello@boulevard.com</a></p>
+    </div>
+
+    <div class="footer-center">
+      <p>
+        Reach out to Boulevard Studio today and let us <br>
+        help you craft designs that elevate your brand <br>
+        to the next level.
+      </p>
+    </div>
+
+    <div class="footer-socials">
+      <a href="https://twitter.com/yourprofile" target="_blank"><i class="fab fa-twitter"></i></a>
+      <a href="https://facebook.com/yourprofile" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://instagram.com/yourprofile" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://github.com/yourprofile" target="_blank"><i class="fab fa-github"></i></a>
+    </div>
+  </div>
+</footer>
+<div class="footer-bottom">
+  <div class="footer-bottom-left">
+    <span>Developed by <strong>John Emmanuel</strong></span>
+    <span>Powered by <strong>HTML & CSS</strong></span>
+  </div>
+  <div class="footer-bottom-right">
+    <a href="#">License</a>
+    <span>|</span>
+    <a href="#">Style Guide</a>
+    <span>|</span>
+    <a href="#">Changelog</a>
+  </div>
+</div>
+
+</body>
+</html>
+
